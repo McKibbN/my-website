@@ -2,7 +2,7 @@
   "name": "my-website",
   "deploy": {
     "install": "true",
-    "build": "mkdir -p dist && find . -mindepth 1 -maxdepth 1 ! -name dist ! -name '.*' ! -name amplify.jsonc -exec cp -r {} dist/ ';'",
+    "build": "mkdir -p dist && for f in *; do [ \"$f\" = dist ] || [ \"$f\" = amplify.jsonc ] || cp -r \"$f\" dist/; done",
     "output_directory": "dist"
   }
 }
