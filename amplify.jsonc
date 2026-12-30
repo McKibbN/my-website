@@ -2,7 +2,7 @@
   "name": "my-website",
   "deploy": {
     "install": "true",
-    "build": "mkdir -p dist && cp -r index.html css js images dist/",
+    "build": "mkdir -p dist && find . -mindepth 1 -maxdepth 1 ! -name dist ! -name '.*' ! -name amplify.jsonc -exec cp -r {} dist/ ';'",
     "output_directory": "dist"
   }
 }
