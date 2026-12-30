@@ -1,0 +1,8 @@
+{
+  "name": "my-website",
+  "deploy": {
+    "install": "true",
+    "build": "mkdir -p dist && cp -r index.html css js images dist/",
+    "output_directory": "dist"
+  }
+}
