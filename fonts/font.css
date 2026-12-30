@@ -1,0 +1,6 @@
+/* Jost — geometric sans that matches the studio logo.
+   Licensed under the SIL Open Font License 1.1; see OFL.txt beside this file. */
+@font-face{font-family:'Jost';font-style:normal;font-weight:400;font-display:swap;src:url('jost-400.ttf') format('truetype')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:500;font-display:swap;src:url('jost-500.ttf') format('truetype')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:600;font-display:swap;src:url('jost-600.ttf') format('truetype')}
+@font-face{font-family:'Jost';font-style:normal;font-weight:700;font-display:swap;src:url('jost-700.ttf') format('truetype')}

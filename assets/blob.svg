@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg width="100%" height="100%" viewBox="0 0 1400 1400" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xml:space="preserve" xmlns:serif="http://www.serif.com/" style="fill-rule:evenodd;clip-rule:evenodd;stroke-linejoin:round;stroke-miterlimit:2;">
+    <g id="Artboard1" transform="matrix(1,0,0,1,-180,-100)">
+        <rect x="180" y="100" width="1400" height="1400" style="fill:none;"/>
+        <g transform="matrix(1.25,0,0,1.25,35,-237.367)">
+            <path d="M360,1280C285.036,1210.21 220.851,1015.97 240,920C259.149,824.031 390.966,792.88 474.897,704.187C558.232,615.495 635.615,515.492 739.189,489.301C842.763,462.515 958.527,515.074 1005.27,598.828C1062.07,700.611 1132.58,976.684 1080,1100C1027.42,1223.32 804.667,1316.11 689.783,1338.73C575.494,1361.94 434.964,1349.79 360,1280Z" style="fill:rgb(95,62,199);"/>
+        </g>
+    </g>
+</svg>
