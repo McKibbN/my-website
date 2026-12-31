@@ -580,3 +580,13 @@ p{font-size:1.05rem}
     display:block;
   }
 }
+
+@media (max-width:480px){
+  .headshot-Capture {
+    max-width: 240px;
+  }
+
+  .blob {
+    max-width: 240px;
+  }
+}
