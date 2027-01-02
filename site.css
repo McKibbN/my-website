@@ -589,4 +589,7 @@ p{font-size:1.05rem}
   .blob {
     max-width: 240px;
   }
+  .ts-library > .menu a{
+    font-size: 8rem;
+  }
 }
